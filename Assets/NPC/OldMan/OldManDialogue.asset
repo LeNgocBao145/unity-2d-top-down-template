@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 41d28d6aba6d3e3498cbce0015edd083, type: 3}
+  m_Name: OldManDialogue
+  m_EditorClassIdentifier: Assembly-CSharp::NPCDialogue
+  npcName: Old Man
+  npcPortrait: {fileID: 21300000, guid: 6b925690863647844a3997cac0ea305a, type: 3}
+  dialogueLines:
+  - Hello there young man!
+  - I will need your help for my future wife
+  - Can you help?
+  - Thanks
+  - I know you'd help
+  - Oh...ok....
+  - Fuck off!
+  autoProgressDelay: 2
+  autoProgressLines: 01y
+  endDialogueLines: 00000000010001y
+  typingSpeed: 0.1
+  npcVoice: {fileID: 8300000, guid: 4ff0a2dd8871dc847b6a16b8724c9bb0, type: 3}
+  voicePitch: 1
+  choices:
+  - dialogueIndex: 2
+    choices:
+    - Yes
+    - No
+    nextDialogueIndices: 0300000005000000i

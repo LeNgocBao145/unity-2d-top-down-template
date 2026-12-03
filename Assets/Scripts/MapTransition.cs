@@ -1,5 +1,4 @@
 using Unity.Cinemachine;
-using UnityEditor.Experimental.GraphView;
 using UnityEngine;
 
 public class MapTransition : MonoBehaviour
@@ -28,6 +27,8 @@ public class MapTransition : MonoBehaviour
         {
             confiner.BoundingShape2D = mapBoundary;
             UpdatePlayerPosition(collision.gameObject);
+            MapController_Manual.Instance.HighLightArea(mapBoundary.name);
+            MapController_Dynamic.Instance.UpdateCurrentArea(mapBoundary.name);
         }
     }
 
